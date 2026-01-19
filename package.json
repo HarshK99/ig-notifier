@@ -1,0 +1,14 @@
+{
+  "name": "instagram-profile-checker",
+  "version": "1.0.0",
+  "description": "Minimal Playwright script to check if an Instagram profile is private or public",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "nodemailer": "^6.9.0",
+    "playwright": "^1.40.0"
+  }
+}
